@@ -1,0 +1,149 @@
+@font-face {
+	font-family: 'Myriad Pro';
+	src: url('fonts/MyriadPro-Regular.woff2') format('woff2'),
+		 url('fonts/MyriadPro-Regular.woff') format('woff'),
+		 url('fonts/MyriadPro-Regular.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Myriad Pro', sans-serif;
+	text-decoration: none;	
+	transition: 0.3s all;
+}
+
+body {
+	background: #fff;
+}
+
+a h5{
+	color: black;
+}
+
+#mainContainer {
+	width: 1280px;
+	margin: 0 auto;
+}
+
+#logoDiv {
+	margin: 60px 0 40px;
+	font-size: 60px;
+}
+
+#buttonsMenu {
+	width: 100%;
+	height: 65px;
+	background-color: #35444f;
+	text-align: center;
+}
+
+#buttonsMenu a {
+	display: inline-block;
+	color: white;
+	font-size: 20px;
+	padding: 20px 40px;
+}
+
+#buttonsMenu a:hover {
+	background-color: #222f3a;
+	border-left: 0.5px solid #fff;
+	border-right: 0.5px solid #fff;
+}
+
+#mainBodyContainer {
+	width: 100%;
+	text-align: center;
+}
+
+#mainMenuContainer, 
+#wrapperForRightSection {
+	display: inline-block;
+	vertical-align: top;
+}
+
+#mainMenuLeftPanel {
+	width: 345px;
+	height: 398px;
+	border: 1px solid #35444f;
+	text-align: left;
+	margin-top: 50px;
+}
+
+#mainMenuLeftPanel a {
+	display: block;
+	font-size: 20px;
+	color: #485863;
+	padding: 27.2px 0 28px 34px;
+}
+
+#mainMenuLeftPanel a:hover {
+	background: #dbdbdb;
+	color: black;
+	padding-left: 65px;
+}
+
+#wrapperForRightSection {
+	width: 880px;
+	margin-left: 50px;
+	margin-top: 50px;
+	text-align: left;
+}
+
+#logoContainer {
+	width: 880px;
+	height: 525px;
+	border: 1px solid #35444f;
+	text-align: center;
+	display: inline-block;
+	position: relative;
+}
+
+#logoContainer img {
+	max-width: 310px;
+	max-height: 100%;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+
+#txtInLogoContainer {
+	margin: 30px;
+}
+
+#footMenu {
+	width: 100%;
+	height: 68px;
+	background-color: #b4b7ba;
+	text-align: left;
+	padding: 0 25px;
+}
+
+#footLinks {
+	display: inline-block;
+	vertical-align: middle;
+}
+
+#footLinks a {
+	display: inline-block;
+	margin: 22px 20px;
+	font-size: 20px;
+	color: black;
+}
+
+#footLinks a:hover {
+	color: #3181a6;
+	border-bottom: 0.5px solid #3181a6;
+	transition: 0s all;
+}
+
+#copy {
+	display: inline-block;
+	float: right;
+	font-size: 20px;
+	margin: 22px 25px 0 0;
+}
